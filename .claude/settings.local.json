@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(**/**)",
+      "Write(**/**)",
+      "Edit(**/**)",
+      "Bash(git:*)",
+      "Bash(ls:*)",
+      "Bash(cat:*)",
+      "Bash(pnpm:*)",
+      "Bash(npm:*)",
+      "Bash(npx:*)",
+      "Bash(node:*)",
+      "Bash(python3:*)",
+      "Bash(find:*)",
+      "Bash(mkdir:*)",
+      "Bash(ssh:*)",
+      "Bash(scp:*)",
+      "Bash(docker:*)",
+      "Bash(gh:*)",
+      "Bash(curl:*)",
+      "Bash(chmod:*)",
+      "Bash(apt:*)",
+      "Bash(sudo:*)",
+      "Bash(systemctl:*)",
+      "Bash(chown:*)"
+    ]
+  }
+}

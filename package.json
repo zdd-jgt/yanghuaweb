@@ -16,6 +16,7 @@
     "db:studio": "turbo -F @2dAgentView1/db db:studio",
     "db:generate": "turbo -F @2dAgentView1/db db:generate",
     "db:migrate": "turbo -F @2dAgentView1/db db:migrate",
+    "db:seed": "turbo -F @2dAgentView1/db db:seed",
     "check": "ultracite check",
     "fix": "ultracite fix",
     "prepare": "husky"
