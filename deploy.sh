@@ -2,10 +2,14 @@
 set -euo pipefail
 
 # ─── Config ──────────────────────────────────────────────
-EC2_IP="18.183.117.170"
-EC2_USER="ubuntu"
-PEM_KEY="/Users/jgt/JGTCode/京城一灯36期/aws相关/enercloud-toky-jgt.pem"
-PROJECT_DIR="/Users/jgt/JGTCode/京城一灯36期/作业/yanghuaweb"
+# Set via environment before running:
+#   export EC2_IP=<your-ec2-ip>
+#   export PEM_KEY=<path-to-pem>
+#   export BETTER_AUTH_SECRET=<your-auth-secret>
+EC2_IP="${EC2_IP:-YOUR_EC2_IP}"
+EC2_USER="${EC2_USER:-ubuntu}"
+PEM_KEY="${PEM_KEY:-YOUR_PEM_KEY_PATH}"
+PROJECT_DIR="${PROJECT_DIR:-$(pwd)}"
 
 # Set via environment: export BETTER_AUTH_SECRET=<your-secret-key>
 # Generate: openssl rand -base64 32
