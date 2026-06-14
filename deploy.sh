@@ -7,7 +7,9 @@ EC2_USER="ubuntu"
 PEM_KEY="/Users/jgt/JGTCode/京城一灯36期/aws相关/enercloud-toky-jgt.pem"
 PROJECT_DIR="/Users/jgt/JGTCode/京城一灯36期/作业/yanghuaweb"
 
-BETTER_AUTH_SECRET="${BETTER_AUTH_SECRET:-cnGTysoDgpSwzDIBdOViR6zr4gxsqgzM}"
+# Set via environment: export BETTER_AUTH_SECRET=<your-secret-key>
+# Generate: openssl rand -base64 32
+BETTER_AUTH_SECRET="${BETTER_AUTH_SECRET:-YOUR_BETTER_AUTH_SECRET}"
 DB_PASSWORD="${DB_PASSWORD:-flowercare_secret}"
 
 SSH="ssh -i $PEM_KEY -o StrictHostKeyChecking=no"
