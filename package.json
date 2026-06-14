@@ -1,0 +1,38 @@
+{
+  "name": "2dAgentView1",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "check-types": "turbo check-types",
+    "dev:web": "turbo -F web dev",
+    "dev:server": "turbo -F server dev",
+    "db:push": "turbo -F @2dAgentView1/db db:push",
+    "db:studio": "turbo -F @2dAgentView1/db db:studio",
+    "db:generate": "turbo -F @2dAgentView1/db db:generate",
+    "db:migrate": "turbo -F @2dAgentView1/db db:migrate",
+    "check": "ultracite check",
+    "fix": "ultracite fix",
+    "prepare": "husky"
+  },
+  "dependencies": {
+    "@2dAgentView1/env": "workspace:*",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@2dAgentView1/config": "workspace:*",
+    "@biomejs/biome": "2.4.16",
+    "@types/node": "^22.13.14",
+    "husky": "latest",
+    "turbo": "^2.9.16",
+    "typescript": "catalog:",
+    "ultracite": "7.8.3"
+  },
+  "packageManager": "pnpm@10.32.0"
+}

@@ -1,0 +1,6 @@
+{
+  "extends": "@2dAgentView1/config/tsconfig.base.json",
+  "compilerOptions": {
+    "strictNullChecks": true
+  }
+}
